@@ -121,7 +121,7 @@ img { display: block; max-width: 100%; }
 .footer-mark { font-size: 22px; }
 .site-footer p { font-size: 9px; color: #827a81; }
 .heart { color: var(--orange); }
-.social-dock { position: fixed; z-index: 4; right: 22px; bottom: 22px; display: flex; align-items: center; gap: 7px; padding: 7px 8px 7px 13px; background: rgba(252,250,247,.96); border: 1px solid rgba(32,27,34,.09); box-shadow: 0 4px 18px rgba(32,27,34,.08); backdrop-filter: blur(12px); border-radius: 30px; }
+.social-dock { position: fixed; z-index: 4; right: 22px; bottom: 22px; display: flex; align-items: center; gap: 7px; padding: 7px 8px 7px 13px; background: rgba(252,250,247,.96); border: 1px solid rgba(32,27,34,.09); box-shadow: 0 8px 24px rgba(32,27,34,.16); backdrop-filter: blur(12px); border-radius: 30px; }
 .dock-label { padding-right: 5px; font-size: 8px; font-weight: 600; color: #777078; }
 .social-dock a { display: grid; place-items: center; height: 30px; width: 30px; border-radius: 50%; transition: background .2s ease; }
 .social-dock a:hover { background: var(--lavender); }
